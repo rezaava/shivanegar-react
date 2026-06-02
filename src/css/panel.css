@@ -1,0 +1,197 @@
+/* ---------- Root variables ---------- */
+:root {
+    --bg-light: #f3f6ff;
+    --bg-white: #ffffff;
+
+    --blue-main: #2563eb;
+    --blue-light: #e2edff;
+
+    --stat-yellow: #fff7d6;
+    --stat-blue: #e7f2ff;
+    --stat-pink: #ffe6ea;
+    --stat-green: #e0ffe7;
+
+    --grad-orange: linear-gradient(135deg, #ff8a00, #ff6a00);
+    --grad-blue: linear-gradient(135deg, #1e90ff, #004aad);
+    --grad-pink: linear-gradient(135deg, #ff5f88, #fe2d55);
+    --grad-green: linear-gradient(135deg, #0cc46b, #059348);
+
+    --radius-main: 22px;
+    --shadow-main: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.dashboard-container {
+    border-radius: 30px;
+} 
+
+/* ---------- Page container ---------- */
+body {
+    background: var(--bg-light);
+}
+
+/* ---------- Breadcrumb ---------- */
+.breadcrumb {
+    background: transparent;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: var(--blue-main);
+    font-weight: 600;
+}
+
+/* ---------- Profile Card ---------- */
+.profile-card {
+    background: var(--blue-light);
+    border-radius: var(--radius-main);
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: var(--shadow-main);
+}
+
+.avatar-wrapper {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #d8d8d8;
+}
+
+/* ---------- Status Boxes ---------- */
+.status-box {
+    position: relative;
+    border-radius: var(--radius-main);
+    padding: 20px;
+    box-shadow: var(--shadow-main);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.status-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 13px 25px rgba(0,0,0,0.08);
+}
+
+.status-content {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.status-content small {
+    color: #555;
+    font-size: 13px;
+}
+
+.status-content span {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Icon shape */
+.icon-shape {
+    width: 45px;
+    height: 45px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* Chevron */
+.status-box i.fa-chevron-left {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.4;
+}
+
+/* ---------- Wallet Card ---------- */
+.wallet-card {
+    background: var(--blue-light);
+    box-shadow: var(--shadow-main);
+    border-radius: var(--radius-main);
+    padding: 20px;
+    text-align: right;
+}
+
+.btn-increase {
+    background: var(--blue-main);
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.btn-increase:hover {
+    opacity: 0.9;
+}
+
+/* ---------- Blue Promo / Active Services ---------- */
+.blue-promo-card {
+    background: var(--blue-main);
+    color: #fff;
+    border-radius: var(--radius-main);
+    padding: 25px;
+    box-shadow: var(--shadow-main);
+}
+
+.active-service-box {
+    background: #ffffff;
+    color: #333;
+    padding: 20px;
+    border-radius: var(--radius-main);
+    box-shadow: var(--shadow-main);
+    text-align: center;
+}
+
+.service-time {
+    color: #666;
+    font-size: 14px;
+}
+
+/* ---------- Invoice Cards ---------- */
+.card {
+    border: none;
+    border-radius: var(--radius-main);
+    box-shadow: var(--shadow-main);
+}
+
+.card-title span {
+    font-weight: bold;
+}
+
+.text-card {
+    color: #555;
+    font-size: 15px;
+}
+
+.btn-success {
+    border-radius: 10px !important;
+}
+
+.order {
+    background: var(--blue-light);
+    border-radius: 10px;
+}
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+    .active-service-box {
+        margin-top: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .status-box {
+        padding: 15px;
+    }
+}

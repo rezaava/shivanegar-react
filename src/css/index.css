@@ -1,0 +1,41 @@
+:root {
+    --primary-color: #4361ee;
+    --there-color:#11b460;
+    --secondary-color: #3a0ca3;
+    --accent-color: #4cc9f0;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+     --construction-color: #1565c0; 
+}
+.bg-heder-blue {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-end-end-radius: 100px;
+    border-end-start-radius: 100px;
+}
+
+.vid-border {
+    border-radius: 1.4rem;
+}
+
+
+
+/* MOBILE MENU */
+@media (max-width: 991.98px) {
+    
+.bg-heder-blue {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-end-end-radius: 70px;
+    border-end-start-radius: 70px;
+}
+
+}
+
+/* SMALL MOBILE */
+@media (max-width: 576px) {
+.bg-heder-blue {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-end-end-radius: 50px;
+    border-end-start-radius: 50px;
+}
+ 
+}

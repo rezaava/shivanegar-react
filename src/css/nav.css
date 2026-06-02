@@ -1,0 +1,136 @@
+.nav-glass {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    right: 16px;
+    z-index: 999;
+
+    border-radius: 22px;
+
+    background: rgba(255, 255, 255, 0.28);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    transition: all 0.35s ease;
+
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.nav-scrolled {
+    left: 120px;
+    right: 120px;
+
+    background: rgba(255, 255, 255, 0.78);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(40px);
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.nav-logo {
+    width: 70px;
+    transition: all 0.35s ease;
+}
+
+.nav-scrolled .nav-logo {
+    width: 56px;
+}
+
+.nav-link {
+    transition: all 0.25s ease;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+.hero-section {
+    padding-top: 120px !important;
+}
+
+/* MOBILE MENU */
+@media (max-width: 991.98px) {
+
+    .nav-glass,
+    .nav-scrolled {
+        left: 10px;
+        right: 10px;
+        top: 10px;
+
+        padding-top: 12px;
+        padding-bottom: 12px;
+
+        border-radius: 18px;
+    }
+
+    .navbar-collapse {
+        margin-top: 16px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .navbar-nav {
+        gap: 8px;
+        align-items: stretch !important;
+    }
+
+    .nav-item {
+        width: 100%;
+    }
+
+    .nav-link {
+        padding: 10px 0;
+    }
+
+    .dropdown-menu {
+        border: none;
+        background: rgba(255,255,255,0.75);
+        backdrop-filter: blur(10px);
+    }
+
+    .d-flex.align-items-center {
+        margin-top: 16px !important;
+        width: fit-content;
+        margin: auto;
+    }
+
+    .d-flex.align-items-center .btn {
+        width: 100%;
+    }
+
+    .nav-logo,
+    .nav-scrolled .nav-logo {
+        width: 58px;
+    }
+
+    .navbar-toggler {
+        border: none;
+        box-shadow: none !important;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 576px) {
+
+    .nav-glass,
+    .nav-scrolled {
+        left: 8px;
+        right: 8px;
+    }
+
+    .hero-section {
+        padding-top: 140px !important;
+    }
+}
+
+.text-justify {
+  text-align: justify;
+}
